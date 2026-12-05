@@ -1,0 +1,11 @@
+{
+  "name": "framer-mcp-server",
+  "version": "1.1.0",
+  "description": "Framer for AI agents: researched posts and SEO fields written into your Framer CMS.",
+  "mcpServers": {
+    "sprites": {
+      "httpUrl": "https://mcp.sprites.ai/mcp",
+      "timeout": 600000
+    }
+  }
+}
