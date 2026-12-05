@@ -1,5 +1,7 @@
 # Framer MCP Server
 
+[![sprites-ai/framer-mcp-server MCP server](https://glama.ai/mcp/servers/sprites-ai/framer-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/sprites-ai/framer-mcp-server)
+
 Framer ships no MCP server of its own. The Sprites MCP server connects your Framer CMS to Claude, ChatGPT and any other MCP client: ask for a post and Sprites researches the keyword, writes it in your site’s voice, sets the SEO fields, and adds it to your CMS collection once you approve it.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![MCP: remote](https://img.shields.io/badge/MCP-remote-6E56CF) ![Transport: streamable HTTP](https://img.shields.io/badge/transport-streamable%20HTTP-informational) ![Auth: OAuth](https://img.shields.io/badge/auth-OAuth-success) ![Hosted by Sprites](https://img.shields.io/badge/hosted%20by-Sprites-111111)
@@ -68,6 +70,10 @@ As a client config (Claude Desktop `claude_desktop_config.json`, Cursor `mcp.jso
 
 **Claude Desktop bundle.** Download `framer-mcp-server-1.1.0.mcpb` from the
 [latest release](https://github.com/sprites-ai/framer-mcp-server/releases/latest) and double-click it to install.
+
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/sprites-ai/framer-mcp-server) shows every tool and its quality score, and lets you call the server from the browser in Glama's MCP Inspector before you install anything.
 
 ## Setup by client
 
