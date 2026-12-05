@@ -3,7 +3,7 @@
   "name": "ai.sprites/framer",
   "title": "Framer by Sprites",
   "description": "Framer for AI agents: researched posts and SEO fields written into your Framer CMS.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/framer",
   "repository": {
     "url": "https://github.com/sprites-ai/framer-mcp-server",
@@ -22,6 +22,17 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/framer-mcp-server/releases/download/v1.1.0/framer-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "b545cd725e99ce79ca083a80fd6ca82c2c82d3e0f8aa3d4c8b40388484b8cdc7",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
